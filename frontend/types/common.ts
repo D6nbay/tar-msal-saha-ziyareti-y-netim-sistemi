@@ -6,7 +6,7 @@ export interface PagedResult<T> {
     pageSize: number;
 }
 
-/* Backend'in hata cevabı */
+/* Backend in hata cevabı */
 export interface ProblemDetails {
     title?: string;
     status?: number;

@@ -1,3 +1,4 @@
+//AI'a yaptırıldı, mantığı öğrenildi
 import axios from "axios";
 import type { PagedResult, ProblemDetails } from "@/types/common";
 import type { Farmer, FarmerRequest } from "@/types/farmer";
